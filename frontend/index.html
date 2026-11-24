@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="The Grace on Mission Project. Reflections on Scripture, a heart for worship, and encouragement to carry the love of Jesus into everyday life.">
+  <meta name="theme-color" content="#0a2342">
+  <title>The Grace on Mission Project | Grace finds you where you are</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="announcement">A little encouragement. A deeper faith. A life on mission.</div>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="The Grace on Mission Project home"><img src="assets/wordmark.png" alt="The Grace on Mission Project" width="180" height="120"></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+  <nav id="navigation" aria-label="Main navigation">
+    <a href="#about">Our heart</a><a href="#reflections">Reflections</a><a href="#collection">The collection</a><a class="nav-contact" href="#connect">Let’s connect</a>
+  </nav>
+</header>
+<main id="main">
+  <section id="home" class="hero section-anchor" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> THE GRACE ON MISSION PROJECT</p>
+      <h1 id="hero-title">Grace finds you<br>where <em>you are.</em></h1>
+      <p class="hero-description">And love gives you a place to begin. Discover encouragement rooted in Scripture and a faith that moves with you into everyday life.</p>
+      <div class="actions"><a class="button primary" href="#reflections">Find encouragement</a><a class="text-link" href="#about">Meet Manasseh</a></div>
+      <div class="hero-signoff"><span class="short-rule"></span><p>Rooted in Christ.<br><strong>Carried into the everyday.</strong></p></div>
+    </div>
+    <figure class="hero-portrait"><img src="assets/manasseh-portrait.png" alt="Manasseh Nkaya in a cream sweater, photographed against a warm gray studio background" width="1448" height="1086" fetchpriority="high"><figcaption><span>FAITH. WORSHIP. EVERYDAY LIFE.</span><strong>Manasseh Nkaya</strong></figcaption></figure>
+  </section>
+  <div class="values-strip" aria-label="Our focus"><span>Rooted in the Word</span><i aria-hidden="true">✦</i><span>Moved by love</span><i aria-hidden="true">✦</i><span>Living on mission</span></div>
+  <section id="about" class="about content-width section-anchor">
+    <div><p class="eyebrow">THE HEART BEHIND THE PROJECT</p><h2>Faith belongs<br>in <em>real life.</em></h2></div>
+    <div class="about-copy"><p class="lead">There is room for you here—right in the middle of your story.</p><p>I’m Manasseh, a worship pastor, a husband, and a father of three. Grace on Mission is a place to reflect on God’s Word, share encouragement, and explore what it means to live out the love of Jesus.</p><p>My hope is simple: that you leave encouraged to take your next step in faith, wherever life finds you today.</p><p class="signature">Manasseh Nkaya</p></div>
+  </section>
+  <section class="devotional" aria-labelledby="devotional-title">
+    <img src="assets/psalm-23-mug.png" alt="A navy Grace on Mission mug beside a Bible open to Psalm 23, on a wooden table by the fireplace" width="1672" height="941" loading="lazy">
+    <div class="devotional-card"><p class="eyebrow">A MOMENT IN THE WORD</p><h2 id="devotional-title">Rest for<br>your soul.</h2><blockquote>“The LORD is my shepherd;<br>I shall not want.”</blockquote><p class="verse">PSALM 23:1 · KJV</p><button class="button cream" data-reflection="shepherd">Read the reflection</button></div>
+  </section>
+  <section id="reflections" class="reflections content-width section-anchor">
+    <div class="section-heading"><div><p class="eyebrow">FOR YOUR EVERYDAY WALK</p><h2>A little space<br>for <em>encouragement.</em></h2></div><p>Pause. Open the Word.<br>Take one faithful step.</p></div>
+    <div class="filters" role="group" aria-label="Filter reflections"><button class="filter active" aria-pressed="true" data-filter="all">All reflections</button><button class="filter" aria-pressed="false" data-filter="faith">Faith</button><button class="filter" aria-pressed="false" data-filter="worship">Worship</button><button class="filter" aria-pressed="false" data-filter="everyday">Everyday life</button></div>
+    <div id="reflection-list" class="reflection-grid" aria-live="polite"></div>
+    <p class="template-note">Opening reflections prepared for this website template.</p>
+  </section>
+  <section id="collection" class="collection section-anchor">
+    <div class="collection-image"><img src="assets/collection.png" alt="Grace on Mission navy T-shirt and blush cap on a wooden table" loading="lazy" width="1536" height="1024"></div>
+    <div class="collection-copy"><p class="eyebrow">THE GRACE ON MISSION COLLECTION</p><h2>A reminder<br>you can <em>carry.</em></h2><p>Classic navy. A touch of softness. A simple message of grace for your daily rhythm.</p><p class="collection-items">T-shirts &nbsp; / &nbsp; Caps &nbsp; / &nbsp; Hoodies &nbsp; / &nbsp; Mugs</p><p class="small">Design concepts from the Grace on Mission collection. Availability and ordering details to come.</p><button class="button primary" id="collection-inquiry">Ask about the collection</button></div>
+  </section>
+  <section id="connect" class="connect content-width section-anchor">
+    <div><p class="eyebrow">YOU DON’T HAVE TO WALK ALONE</p><h2>Let’s<br><em>connect.</em></h2><p>Have a question, an encouraging word, or a prayer request? You’re welcome to reach out.</p><p class="small">Messages are stored privately for the ministry to review. Please share only what you are comfortable sending.</p></div>
+    <form id="contact-form">
+      <div class="form-row"><label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="First and last name"></label><label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label></div>
+      <label>I’m reaching out about<select name="topic"><option value="general">A general message</option><option value="prayer">A prayer request</option><option value="collection">The collection</option></select></label>
+      <label>Your message<textarea name="message" required minlength="10" maxlength="5000" rows="4" placeholder="What’s on your heart?"></textarea></label>
+      <div class="honeypot" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label class="checkbox"><input name="consent" type="checkbox" required><span>I agree to have my message and contact details stored so the ministry can review and respond. <button type="button" class="inline-link" id="privacy-open">Privacy details</button></span></label>
+      <div class="form-submit"><button class="button primary" type="submit">Send my message</button><p id="form-status" role="status" aria-live="polite"></p></div>
+    </form>
+  </section>
+</main>
+<footer><div class="footer-inner"><a class="footer-brand" href="#home"><img src="assets/wordmark.png" alt="The Grace on Mission Project" width="180" height="120" loading="lazy"></a><p>Grace finds you where you are.<br><span>Take it with you.</span></p><a href="#connect">Stay connected</a></div><div class="footer-bottom"><span>© <span id="year"></span> The Grace on Mission Project</span><span>Rooted in Christ. Moved by love.</span></div></footer>
+<dialog id="reader"><button class="dialog-close" aria-label="Close dialog">×</button><div id="reader-content"></div></dialog>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"name":"grace-on-mission-source","private":true,"version":"1.0.0","scripts":{"check":"node --check frontend/app.js"}}
